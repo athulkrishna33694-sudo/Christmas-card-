@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MARRY CHRISTMAS MY PRINCESS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #b30000, #ff4d4d);
+  color: white;
+  text-align: center;
+}
+.container {
+  padding: 20px;
+}
+h1 {
+  font-size: 32px;
+}
+.card {
+  background: rgba(255,255,255,0.15);
+  border-radius: 20px;
+  padding: 20px;
+  margin: 15px;
+}
+img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 4px solid white;
+  object-fit: cover;
+}
+.counter {
+  font-size: 20px;
+  margin-top: 10px;
+}
+audio {
+  margin-top: 15px;
+}
+.footer {
+  margin-top: 30px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1> Merry Christmas My Love 🎄</h1>
+<h2>this Our 2nd Christmas Together ❤️</h2>
+
+<div class="card">
+  <img src="IMG-20250602-WA0111.jpg" alt="Her Photo">
+  <h2>For My Love, <span style="color:#ffd700;">Krishnajaa</span></h2>
+</div>
+
+<div class="card">
+  <p>
+    This is our second Christmas together,  
+    iam very happy to be with you in this christhmas
+   I don't want any Christmas gift from you bocz 
+  You was an un wrapped gift I got early . Thank you
+  Caring keeping me happy every thing.i want to celebrate every christmas with you . So happy Christmas my love🎄.i love you so much 💗. Ummah 😚
+    
+  </p>
+</div>
+
+<div class="card">
+  <h3>2nd Christmas with you 🎄💕
+My  heart is craving to loves you endlessly ❤️
+You give me so much beautiful memories 💗
+You was the reason I was smiling all day 😌
+You are my favorite part of my life 💗😚.
+</h3>
+  <div id="loveCounter" class="counter"></div>
+</div>
+
+<div class="card">
+  <h3> i counting to next Christmas which we can celebrate together be with me forever 💗</h3>
+  <div id="countdown" class="counter"></div>
+</div>
+
+<div class="card">
+  <h3>SNOW MAN YOUR FAVORITE </h3>
+  <audio controls autoplay loop>
+    <source src="song.mp3" type="audio/mpeg">
+    Your browser does not support audio.
+  </audio>
+</div>
+
+<div class="footer">
+  Made with ❤️ by Athul
+</div>
+
+</div>
+
+<script>
+// ❤️ Love Counter (CHANGE DATE)
+const startDate = new Date("2025-05-25T08:35:00");
+
+function updateLoveCounter() {
+  const now = new Date();
+  const diff = now - startDate;
+
+  const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+  const minutes = Math.floor((diff / (1000 * 60)) % 60);
+  const seconds = Math.floor((diff / 1000) % 60);
+
+  document.getElementById("loveCounter").innerHTML =
+    `${days} Days ${hours} Hours ${minutes} Minutes ${seconds} Seconds`;
+  }
+setInterval(updateLoveCounter, 1000);
+
+// 🎄 Christmas Countdown
+const christmas = new Date("December 25, 2025 00:00:00");
+
+function updateCountdown() {
+  const now = new Date();
+  const diff = christmas - now;
+
+  const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+  const minutes = Math.floor((diff / (1000 * 60)) % 60);
+  const seconds = Math.floor((diff / 1000) % 60);
+
+  document.getElementById("countdown").innerHTML =
+    `${days} Days ${hours} Hours ${minutes} Minutes ${seconds} Seconds`;
+}
+setInterval(updateCountdown, 1000);
+</script>
+
+</body>
+</html>
+
+  
+
+
